@@ -30,6 +30,11 @@ window.PORTAL_CONFIG = {
           // Temporário: ainda não migrado para o servidor novo (128.0.0.82). Reverter quando migrar.
           url: "http://128.0.132.205:8000",
           icone: "📅"
+        },
+        {
+          nome: "App Cornélia",
+          descricao: "Gestão de transportes de cavaletes — Operadora, Armazém, Chefes de Secção",
+          url: "http://128.0.0.82:4000"
         }
       ]
     }
