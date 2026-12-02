@@ -32,6 +32,14 @@ window.PORTAL_CONFIG = {
           icone: "📅"
         },
         {
+          nome: "Quadros Kaizen Diário",
+          descricao: "Quadro de Supervisão — faturação, qualidade, paragens, remontas, set-ups, EBITDA e reprocessados",
+          // Fica no Lab Data; o login é pedido pelo próprio Lab Data (contas dos quadros)
+          url: "http://128.0.0.82:3000/quadros.html",
+          icone: "📈",
+          login: true
+        },
+        {
           nome: "App Cornélia",
           descricao: "Gestão de transportes de cavaletes — Operadora, Armazém, Chefes de Secção",
           url: "http://128.0.0.82:4000"

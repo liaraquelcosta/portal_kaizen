@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Portal — Aplicações</title>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -25,7 +25,7 @@
 
 <footer>Portal interno — não substitui o acesso/login de cada aplicação.</footer>
 
-<script src="config.js?v=5"></script>
+<script src="config.js?v=6"></script>
 <script>
   const main = document.getElementById('main');
 
@@ -45,7 +45,7 @@
       link.className = 'cartao';
       link.href = app.url;
       link.innerHTML = `
-        <h3>${app.nome}</h3>
+        <h3>${app.nome}${app.login ? ' <span class="selo-login" title="Pede utilizador e password">🔒 Login</span>' : ''}</h3>
         <p>${app.descricao || ''}</p>
       `;
       cartoes.appendChild(link);

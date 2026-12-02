@@ -97,3 +97,15 @@ footer {
   font-size: 0.8rem;
   padding: 20px;
 }
+
+.selo-login {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: #eef1f8;
+  color: var(--azul-kaizen);
+  font-size: 0.72rem;
+  font-weight: 700;
+  vertical-align: middle;
+}
