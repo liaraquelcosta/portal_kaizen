@@ -13,8 +13,8 @@ window.PORTAL_CONFIG = {
           icone: "🍳"
         },
         {
-          nome: "Lab Data",
-          descricao: "Dashboard de Cor (SIGEFA) e Análise de lotes macro",
+          nome: "Portal Somelos",
+          descricao: "Ferramentas e dashboards de laboratório, produção e logística",
           url: "http://128.0.0.82:3000",
           icone: "🧪"
         },
